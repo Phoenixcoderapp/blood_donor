@@ -1,0 +1,58 @@
+name: blood_donner
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^2.0.0
+  flutter_native_splash: ^2.4.8
+  flutter_svg: ^2.0.10
+  url_launcher: ^6.3.3
+  firebase_core: ^5.2.0
+  cloud_firestore: ^7.2.0
+  firebase_auth: ^7.1.0
+  firebase_app_check: ^0.5.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.4
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo/icon.svg
+    - assets/images/logo/logo.svg
+    - assets/images/logo/logo.png
+
+  fonts:
+    - family: FugazOne
+      fonts:
+        - asset: assets/fonts/FugazOne-Regular.ttf
+
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/images/logo/logo.svg
+  android_12:
+    image: assets/images/logo/logo.svg
+    color: "#ffffff"
+  android: true
+  ios: true
+  web: false
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/logo/logo.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/logo/logo.png"
